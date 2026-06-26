@@ -1,0 +1,148 @@
+SITE,MACROPLOT,TRANSECT,QUADRAT_DIST_FT,QUADRAT_SAMPLE,TYPE,bag 1 wet mass (g),bag 2 wet mass (g),EMPTY_BAG_G,BAG1_DRY_G,BAG2_DRY_G,Notes
+Arcadia,far_up,S,6,1,herb,63.6,,53,,,No collection
+Arcadia,far_up,N,6,2,herb,63.3,,53,,,No collection
+Arcadia,far_up,N,6,1,litter,1033.2,,53,647.7,,
+Arcadia,far_up,S,6,2,litter,223.3,,53,117.9,,
+Arcadia,far_up,N,6,1,shrub,67,,53,,,No collection
+Arcadia,far_up,S,6,2,shrub,63.3,,53,53,,
+Arcadia,far_wet,W,6,1,herb,191.2,,53,74.2,,
+Arcadia,far_wet,E,6,2,herb,199.6,,53,74.5,,
+Arcadia,far_wet,W,6,1,litter,167.4,,53,119.5,,
+Arcadia,far_wet,E,6,2,litter,59.9,,53,,,No collection
+Arcadia,far_wet,E,6,1,shrub,63.3,,53,,,No collection
+Arcadia,far_wet,W,6,2,shrub,64.1,,53,,,No collection
+Arcadia,tran_up,SW,6,1,herb,120,,53,64.2,,
+Arcadia,tran_up,SW,24,2,herb,110.6,,53,64.5,,
+Arcadia,tran_up,SW,24,1,litter,226.4,,53,114.7,,
+Arcadia,tran_up,SW,6,2,litter,86.8,,53,65.2,,
+Arcadia,tran_up,SW,24,1,shrub,67.5,,53,,,No collection
+Arcadia,tran_up,SW,6,2,shrub,62,,53,,,No collection
+Arcadia,tran_wet,SE,6,1,herb,220.8,,53,76.6,,
+Arcadia,tran_wet,SE,24,2,herb,171,,53,69,,
+Arcadia,tran_wet,SE,6,1,litter,125.7,,53,78.4,,
+Arcadia,tran_wet,SE,24,2,litter,95.1,,53,66,,
+Arcadia,tran_wet,SE,6,1,shrub,66.8,,53,,,No collection
+Arcadia,tran_wet,SE,24,2,shrub,66.1,,53,53.2,,
+Lyman,far_up,NW,6,1,herb,55.9,,55,54.6,,
+Lyman,far_up,SE,6,2,herb,57,,55,55.7,,
+Lyman,far_up,SE,6,1,litter,425.8,,55,380.1,,
+Lyman,far_up,NW,6,2,litter,251.4,,55,239.7,,
+Lyman,far_up,SE,6,1,shrub,197.3,81.7,55,178,78.5,
+Lyman,far_up,NW,6,2,shrub,357.2,79.9,55,312,77,
+Lyman,far_wet,SE,6,1,herb,104.8,,55,102.5,,
+Lyman,far_wet,NW,6,2,herb,75.6,,55,74,,
+Lyman,far_wet,NW,6,1,litter,222.2,,55,195.4,,
+Lyman,far_wet,SE,6,2,litter,386.5,,55,293.8,,
+Lyman,far_wet,NW,6,1,shrub,126.5,,55,118.1,,
+Lyman,far_wet,SE,6,2,shrub,172.6,,55,154.2,,
+Lyman,tran_up,W,6,1,herb,68.8,,55,65.9,,
+Lyman,tran_up,E,6,2,herb,55,,55,52.9,,
+Lyman,tran_up,W,6,1,litter,425.1,,55,396.8,,
+Lyman,tran_up,E,6,2,litter,252.4,,55,237.1,,
+Lyman,tran_up,E,6,1,shrub,122.22,,55,112.4,,
+Lyman,tran_up,W,6,2,shrub,61.9,,55,58.9,,
+Lyman,tran_wet,12,6,1,herb,80.5,,55,75.1,,
+Lyman,tran_wet,12,24,2,herb,66.1,,55,63,,
+Lyman,tran_wet,330,6,1,herb,70.8,,55,66.8,,
+Lyman,tran_wet,330,6,2,litter,900.8,,55,701.5,,
+Lyman,tran_wet,12,24,1,litter,223.1,,55,196.4,,
+Lyman,tran_wet,12,6,2,litter,121.5,,55,112.5,,
+Lyman,tran_wet,330,6,1,shrub,208.5,,55,181.8,,
+Lyman,tran_wet,12,24,2,shrub,75.8,,55,71.5,,
+Lyman,tran_wet,12,6,1,shrub,58.8,,55,57,,
+Noanet,far_up,W,6,2,herb,61.5,,57.1,54.4,,
+Noanet,far_up,E,6,1,herb,58.4,,57.1,54.7,,
+Noanet,far_up,W,6,2,litter,162.4,,57.1,138.1,,
+Noanet,far_up,E,6,1,litter,117.9,,57.1,103.8,,
+Noanet,far_up,W,6,2,shrub,70.9,,57.1,62.7,,
+Noanet,far_up,E,6,1,shrub,58.2,,57.1,53.7,,
+Noanet,far_wet,E,6,2,herb,121.6,,57.1,66.6,,
+Noanet,far_wet,S,6,1,herb,101.5,,57.1,83.7,,
+Noanet,far_wet,S,6,2,litter,91.5,,57.1,62,,
+Noanet,far_wet,E,6,1,litter,60.9,,57.1,55.8,,
+Noanet,far_wet,E,6,2,shrub,57.4,,57.1,,,No shrub
+Noanet,far_wet,S,6,1,shrub,57.1,,57.1,,,No shrub
+Noanet,tran_up,NW,6,2,herb,64.4,,57.1,55.8,,Transect Direction not provided
+Noanet,tran_up,NW,24,1,herb,61.3,,57.1,53.5,,Transect Direction not provided
+Noanet,tran_up,NW,6,2,litter,165.3,,57.1,143.1,,Transect Direction not provided
+Noanet,tran_up,NW,24,1,litter,311.8,,57.1,264.9,,Transect Direction not provided
+Noanet,tran_up,NW,6,2,shrub,68.1,,57.1,57.5,,Transect Direction not provided
+Noanet,tran_up,NW,24,1,shrub,60.8,,57.1,,,Transect Direction not provided
+Noanet,tran_wet,SE,6,2,herb,66.9,,57.1,61.2,,Transect Direction not provided
+Noanet,tran_wet,SE,24,1,herb,327.3,,57.1,102.4,,Transect Direction not provided
+Noanet,tran_wet,SE,6,2,litter,279.7,,57.1,203.7,,Transect Direction not provided
+Noanet,tran_wet,SE,24,1,litter,128.3,,57.1,84.8,,Transect Direction not provided
+Noanet,tran_wet,SE,24,2,shrub,61.9,,57.1,57.4,,Transect Direction not provided
+Noanet,tran_wet,SE,6,1,shrub,57.2,,57.1,,,No shrub; Transect Direction not provided
+Notchview,far_up,SW,6,2,herb,84.4,,53.5,77.5,,
+Notchview,far_up,NW,6,1,herb,61.5,,53.5,58.4,,
+Notchview,far_up,SW,6,2,litter,253.9,,53.5,226,,
+Notchview,far_up,NW,6,1,litter,113.9,,53.5,104.6,,
+Notchview,far_up,NW,6,2,shrub,58.8,,53.5,,,No shrubs to collect
+Notchview,far_up,SW,6,1,shrub,58.8,,53.5,53.8,,
+Notchview,far_wet,130,6,2,herb,106.4,,53.5,94.3,,
+Notchview,far_wet,45,6,1,herb,114.8,,53.5,91,,
+Notchview,far_wet,130,6,2,litter,176.3,,53.5,156.6,,
+Notchview,far_wet,NE,6,1,litter,673.7,,53.5,369,,
+Notchview,far_wet,NE,6,2,shrub,56.4,,53.5,,,No shrubs to collect
+Notchview,far_wet,130,6,1,shrub,189.5,,53.5,146.5,,
+Notchview,tran_up,135,6,2,herb,56.4,,53.5,,,No herbs to collect
+Notchview,tran_up,135,24,1,herb,56.4,,53.5,,,No herbs to collect
+Notchview,tran_up,135,6,2,litter,152.7,,53.5,136.7,,
+Notchview,tran_up,135,24,1,litter,308.8,,53.5,278.8,,
+Notchview,tran_up,135,6,2,shrub,56.4,,53.5,,,No shrubs to collect
+Notchview,tran_up,135,24,1,shrub,128.8,,53.5,115.2,,
+Notchview,tran_wet,45,24,2,herb,66.3,,53.5,62.8,,
+Notchview,tran_wet,45,6,1,herb,71.8,,53.5,66.8,,
+Notchview,tran_wet,45,6,2,litter,375.4,,53.5,304.1,,
+Notchview,tran_wet,45,24,1,litter,116.8,,53.5,105.8,,
+Notchview,tran_wet,45,24,2,shrub,56.4,,53.5,,,No shrubs to collect
+Notchview,tran_wet,45,6,1,shrub,56.4,,53.5,,,No shrubs to collect
+PeakedMtn,far_up,N,6,2,herb,76.9,,55.8,62.1,,
+PeakedMtn,far_up,S,6,1,herb,59.6,,55.8,55.4,,
+PeakedMtn,far_up,N,6,2,litter,219.5,,55.8,161.5,,
+PeakedMtn,far_up,S,6,1,litter,312.8,,55.8,201.9,,
+PeakedMtn,far_up,N,6,2,shrub,63.5,,55.8,57.6,,
+PeakedMtn,far_up,S,6,1,shrub,70,,55.8,60.4,,
+PeakedMtn,far_wet,N,6,2,herb,82.8,,55.8,60.1,,
+PeakedMtn,far_wet,S,6,1,herb,129.3,,55.8,77.4,,
+PeakedMtn,far_wet,S,6,2,litter,140,,55.8,98.7,,
+PeakedMtn,far_wet,N,6,1,litter,171.7,,55.8,115.2,,
+PeakedMtn,far_wet,S,6,2,shrub,58.1,,55.8,,,No Collection
+PeakedMtn,far_wet,N,6,1,shrub,57.9,,55.8,,,No Collection
+PeakedMtn,tran_up,N,24,2,herb,57.8,,55.8,,,No Collection
+PeakedMtn,tran_up,N,6,1,herb,57.8,,55.8,,,No Collection
+PeakedMtn,tran_up,N,6,2,litter,198.6,,55.8,129.4,,
+PeakedMtn,tran_up,N,24,1,litter,276,,55.8,168.3,,
+PeakedMtn,tran_up,N,6,2,shrub,89.4,,55.8,78.8,,
+PeakedMtn,tran_up,N,24,1,shrub,65.1,,55.8,58.9,,
+PeakedMtn,tran_wet,S,24,2,herb,78.3,,55.8,59.4,,
+PeakedMtn,tran_wet,S,6,1,herb,85.3,,55.8,62.7,,
+PeakedMtn,tran_wet,S,24,2,litter,284.7,,55.8,188.7,,
+PeakedMtn,tran_wet,S,6,1,litter,170.9,,55.8,125.9,,
+PeakedMtn,tran_wet,S,6,2,shrub,57.4,,55.8,,,No Collection
+PeakedMtn,tran_wet,S,24,1,shrub,58.3,,55.8,55.5,,
+Ward,far_up,E,6,2,herb,56.3,,54.6,54.8,,
+Ward,far_up,W,6,1,herb,56.3,,54.6,54.5,,
+Ward,far_up,W,6,2,litter,148.8,,54.6,136.5,,
+Ward,far_up,E,6,1,litter,174.3,,54.6,161.5,,
+Ward,far_up,E,6,2,shrub,56.4,,54.6,54.4,,
+Ward,far_up,W,6,1,shrub,103.1,,54.6,78.4,,
+Ward,far_wet,W,6,2,herb,81.1,,54.6,74.8,,
+Ward,far_wet,E,6,1,herb,63.3,,54.6,58.5,,
+Ward,far_wet,E,6,2,litter,108.1,,54.6,100.1,,
+Ward,far_wet,W,6,1,litter,180.7,,54.6,161.9,,
+Ward,far_wet,W,6,2,shrub,55.4,,54.6,53.4,,
+Ward,far_wet,E,6,1,shrub,78.2,,54.6,72.1,,
+Ward,tran_up,N,24,2,herb,61.8,,54.6,58.8,,Transect Direction not provided
+Ward,tran_up,N,6,1,herb,56.8,,54.6,54.3,,Transect Direction not provided
+Ward,tran_up,N,24,2,litter,568.7,,54.6,431.6,,Transect Direction not provided
+Ward,tran_up,N,6,1,litter,132.4,,54.6,121.8,,Transect Direction not provided
+Ward,tran_up,N,6,2,shrub,58.2,,54.6,55,,Transect Direction not provided
+Ward,tran_up,N,24,1,shrub,55.8,,54.6,,,No shrub collected; Transect Direction not provided
+Ward,tran_wet,SW,24,2,herb,58.5,,54.6,56.5,,Transect Direction not provided
+Ward,tran_wet,SW,6,1,herb,56.5,,54.6,53.9,,Transect Direction not provided
+Ward,tran_wet,SW,24,2,litter,142.7,,54.6,128.7,,Transect Direction not provided
+Ward,tran_wet,SW,6,1,litter,209.5,,54.6,190.1,,Transect Direction not provided
+Ward,tran_wet,SW,6,2,shrub,282,,54.6,166.8,,Transect Direction not provided
+Ward,tran_wet,SW,24,1,shrub,55.9,,54.6,53.9,,Transect Direction not provided

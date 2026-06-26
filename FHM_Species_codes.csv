@@ -1,0 +1,356 @@
+topspecies,FHM_SPECIES,COMMON_NAME,GENUS,SPECIES_NAME,REMARK,YEAR_DROPPED,YEAR_INTRODUCED,type,gesp
+0,1,shrub,,,,,2001,,
+0,10,fir sp.,Abies,sp.,,,,softwood,ABSP
+0,11,Pacific silver fir,Abies,amabilis,,,,softwood,ABAM
+12,12,balsam fir,Abies,balsamea,,,,softwood,ABBA
+0,14,bristlecone fir,Abies,bracteata,,,,softwood,ABBR
+0,15,white fir,Abies,concolor,,,,softwood,ABCO
+0,16,Fraser fir,Abies,fraseri,,,,softwood,ABFR
+0,17,grand fir,Abies,grandis,,,,softwood,ABGR
+0,18,corkbark fir,Abies,lasiocarpa var.arizonica,,,,softwood,ABLA
+0,19,subalpine fir,Abies,lasiocarpa,,,,softwood,ABLA
+0,20,California red fir,Abies,magnifica var.magnifica,,,,softwood,ABMA
+0,21,Shasta red fir,Abies,magnifica var. shastensis,,,,softwood,ABMA
+0,22,noble fir,Abies,procera,,,,softwood,ABPR
+0,41,Port-Orford-cedar,Chamaecyparis,lawsoniana,,,,softwood,CHLA
+0,42,Alaska-Yellow-cedar,Chamaecyparis,nootkatensis,,,,softwood,CHNO
+0,43,Atlantic white-cedar,Chamaecyparis,thyoides,,,,softwood,CHTH
+0,50,Cypress,Cupressus,sp.,,,,softwood,CUSP
+0,51,Arizona cypress,Cupressus,arizonica,,,,softwood,CUAR
+0,52,Baker cypress,Cupressus,bakeri,,,,softwood,CUBA
+0,53,Tecate cypress,,,,,1994,softwood,
+0,54,Monterey cypress,,,,,1994,softwood,
+0,55,Sargent cypress,,,,,1994,softwood,
+0,57,Redcedar/Juniper,,,,,1994,softwood,JUVI
+0,58,Pinchot juniper (w),Juniperis,pinchotii,,,,softwood,JUPI
+0,59,Red berry juniper (w),Juniperis,erythrocarpa,,,,softwood,JUER
+0,60,Redcedar/Juniper,Juniperis,sp.,Changed to 57 in 1994 ,1994,,softwood,JUSP
+0,61,Ashe juniper,Juniperis,ashei,,,,softwood,JUAS
+0,62,California juniper (w),Juniperis,Californica,,,,softwood,JUCA
+0,63,Alligator juniper (w),Juniperis,deppeana,,,,softwood,JUDE
+0,64,Western juniper (w),Juniperis,occidentalis,,,,softwood,JUOC
+0,65,Utah juniper (w),Juniperis,osteosperma,,,,softwood,JUOS
+0,66,Rocky Mountain juniper(w),Juniperus,scopulorum,,,,softwood,JUSC
+0,67,southern redcedar,Juniperus,sillcicola,,,,softwood,JUSI
+68,68,eastern redcedar,Juniperus,virginina,,,,softwood,JUVI
+0,69,one-seed juniper (w),Juniperis,monosperma,,,,softwood,JUMO
+0,70,Larch (introduced),Larix,sp.,,,,softwood,LASP
+71,71,tamarack (native),Larix,laricina,,,,softwood,LALA
+0,72,subalpine larch,Larix,lyallii,,,,softwood,LALY
+0,73,western larch,Larix,occidentallis,,,,softwood,LAOC
+0,81,incense-cedar,Libocedrus,decurrens,,,,softwood,LIDE
+0,90,spruce,Picea,sp.,,,,softwood,PISP
+91,91,Norway spruce,Picea,abies,,,,softwood,PIAB
+0,92,Brewer spruce,Picea,breweriana,,,,softwood,PIBR
+0,93,Engelmann spruce,Picea,engelmannii,,,,softwood,PIEN
+94,94,white spruce,Picea,glauca,,,,softwood,PIGL
+95,95,black spruce,Picea,mariana,,,,softwood,PIMA
+0,96,blue spruce,Picea,pungens,,,,softwood,PIPU
+97,97,red spruce,Picea,rubens,,,,softwood,PIRU
+0,98,Sitka spruce,Picea,sitchensis,,,,softwood,PISI
+0,99,Lutz spruce,,,,,1994,softwood,
+0,101,whitebark pine,Pinus,albicaulis,,,,softwood,PIAL
+0,102,bristlecone pine,Pinus,aristata,,,,softwood,PIAR
+0,103,knobcone pine,Pinus,attenuata,,,,softwood,PIAT
+0,104,foxtail pine,Pinus,balfouriana,,,,softwood,PIBA
+105,105,jack pine,Pinus,banksiana,,,,softwood,PIBA
+0,106,common pinyon (w),Pinus,edulis,,,,softwood,PIED
+0,107,sand pine,Pinus,clausa,,,,softwood,PICL
+0,108,lodgepole pine,Pinus,contorta,,,,softwood,PICO
+0,109,coulter pine,Pinus,coulteri,,,,softwood,PICO
+110,110,shortleaf pine,Pinus,echinata,,,,softwood,PIEC
+0,111,slash pine,Pinus,elliottii,,,,softwood,PIEL
+0,112,Apache pine,Pinus,engelmannii,,,,softwood,PIEN
+0,113,limber pine,Pinus,flexilis var. reflexa,,,,softwood,PIFL
+0,114,Mexican white pine,Pinus,flexilis var. reflexa,,,,softwood,PIFL
+0,115,spruce pine,Pinus,glabra,,,,softwood,PIGL
+0,116,Jeffrey pine,Pinus,jeffreyi,,,,softwood,PIJE
+0,117,Sugar pine,Pinus,lambertiana,,,,softwood,PILA
+0,118,Chihuahua pine,Pinus,leiophylla,,,,softwood,PILE
+0,119,Western white pine,Pinus,monticola,,,,softwood,PIMO
+0,120,bishop pine,Pinus,muricata,,,,softwood,PIMU
+0,121,longleaf pine,Pinus,palustris,,,,softwood,PIPA
+0,122,ponderosa pine,Pinus,ponderosa,,,,softwood,PIPO
+0,123,table mountain pine,Pinus,pungens,,,,softwood,PIPU
+0,124,monterey pine,Pinus,radiata,,,,softwood,PIRA
+125,125,red pine,Pinus,resinosa,,,,softwood,PIRE
+126,126,pitch pine,Pinus,rigida,,,,softwood,PIRI
+0,127,Digger pine,Pinus,sabiniana,,,,softwood,PISA
+0,128,pond pine,Pinus,serotina,,,,softwood,PISE
+129,129,eastern white pine,Pinus,strobus,,,,softwood,PIST
+0,130,Scotch pine,Pinus,sylvestris,,,,softwood,PISY
+131,131,loblolly pine,Pinus,taeda,,,,softwood,PITA
+132,132,Virginia pine,Pinus,virginiana,,,,softwood,PIVI
+0,133,Singleleaf pinyon (w),Pinus,monophylla,,,,softwood,PIMO
+0,134,Border pinyon (w),Pinus,discolor,,,,softwood,PIDI
+0,135,Arizona pine,Pinus,ponderosa var. arizonica,,,,softwood,PIPO
+0,136,Austrian pine,Pinus,strobiformis,,,,softwood,PIST
+0,137,washoe pine,Pinus,washoensis,,,,softwood,PIWA
+0,138,four-leaf pine,Pinus,quadrifolia,,,,softwood,PIQU
+0,139,Austrian pine,Pinus,nigra,Changed to 136 in 1994 ,1994,,softwood,PINI
+0,140,Mexican pinyon pine (w),Pinus,cembroides,,,,softwood,PICE
+0,142,Great Basin bristlecone,,,,,2000,softwood,
+0,143,Arizone pinyon pine,,,,,2000,softwood,
+0,201,bigcone Douglas-fir,Pseudotsuga,macrocarpa,,,,softwood,PSMA
+0,202,Douglas-fir,Pseudotsuga,menziesii,,,,softwood,PSME
+0,211,redwood,Sequoia,sempervirens,,,,softwood,SESE
+0,212,giant sequoia,Sequoiadendron,giganteum,,,,softwood,SEGI
+0,221,baldcypress,Taxodium,distichum,,,,softwood,TADI
+0,222,pondcypress,Taxodium,distichum var. nutans,,,,softwood,TADI
+0,231,Pacific yew,Taxus,brevifolia,,,,softwood,TABR
+241,241,northern white-cedar,Thuja,occidentalis,,,,softwood,THOC
+0,242,western redcedar,Thuja,plicata,,,,softwood,THPL
+0,251,California torreya,Torreya,Californica,,,,softwood,TOCA
+0,252,Florida torreya,,,,,2000,softwood,
+0,260,hemlock,Tsuga,sp.,,,,softwood,TSSP
+261,261,eastern hemlock,Tsuga,canadensis,,,,softwood,TSCA
+0,262,Carolina hemlock,Tsuga,caroliniana,,,,softwood,TSCA
+0,263,western hemlock,Tsuga,heterophylla,,,,softwood,TSHE
+0,264,mountain hemlock,Tsuga,mertensiana,,,,softwood,TSME
+0,270,Australian pine,,,,,2000,softwood,
+0,299,unknown softwood,,,,,2001,softwood,
+0,300,acacia (w),Acacia,sp.,,1994,,hardwood,ACSP
+0,310,maple,Acer,sp.,,,,hardwood,ACSP
+0,311,Florida maple,Acer,barbatum,,,,hardwood,ACBA
+0,312,bigleaf maple,Acer,macrophyllum,,,,hardwood,ACMA
+0,313,boxelder,Acer,negundo,,,,hardwood,ACNE
+0,314,black maple,Acer,nigrum,,,,hardwood,ACNI
+315,315,striped maple,Acer,pennsylvanicum,,,,hardwood,ACPE
+316,316,red maple,Acer,rubrum,,,,hardwood,ACRU
+0,317,silver maple,Acer,saccharinum,,,,hardwood,ACSA
+318,318,sugar maple,Acer,saccharum,,,,hardwood,ACSA
+0,319,mountain maple,Acer,spicatum,,,,hardwood,ACSP
+0,320,Noraway Maple,Acer,platanoides,,,,hardwood,ACPL
+0,321,Rocky Mountain maple (w),Acer,glabrum,,,,hardwood,ACGL
+0,322,Bigtooth Maple (w),Acer,grandidentatum,,,,hardwood,ACGR
+0,323,chalk maple,,,,,2000,hardwood,
+0,330,"buckeye, horsechestnut",Aesculus,sp.,,,,hardwood,AESP
+0,331,Ohio buckeye,Aesculus,glabra,,,,hardwood,AEGL
+0,332,yellow buckeye,Aesculus,octandra,,,,hardwood,AEOC
+0,333,California buckeye,Aesculus,californica,,,,hardwood,AECA
+0,334,Texas buckeye,,,,,2000,hardwood,
+0,341,ailanthus,Ailanthus,altissima,,,,hardwood,AIAL
+0,345,"mimosa, silktree",,,,,2000,hardwood,
+0,350,alder,Alnus,sp.,,1994,,hardwood,ALSP
+0,351,red alder,Alnus,rubra,,1994,,hardwood,ALRU
+0,352,white alder,Alnus,rhombifolia,,,,hardwood,ALRH
+0,353,Sitka alder,Alnus,sinuata,,1994,,hardwood,ALSI
+0,354,thinleaf alder,Alnus,tenuifolia,,1994,,hardwood,ALTE
+0,355,European alder,Alnus,glutinosa,,,,hardwood,ALGL
+0,356,serviceberry,Amelanchie,sp.,,,,hardwood,AMSP
+0,357,Speckled Alder,Alnus,Rugosa,,1994,,hardwood,ALRU
+0,361,Pacific madrone,Arbutus,menziesii,,,,hardwood,ARME
+0,367,pawpaw,Asimina,triloba,,,,hardwood,ASTR
+0,370,birch sp.,Betula,sp.,,,,hardwood,BESP
+371,371,yellow birch,Betula,alleghaniensis,,,,hardwood,BEAL
+372,372,sweet birch,Betula,lenta,,,,hardwood,BELE
+0,373,river birch,Betula,nigra,,,,hardwood,BENI
+0,374,water birch,Betula,occidentalis,,1994,,hardwood,BEOC
+375,375,paper birch,Betula,papyrifera,,,,hardwood,BEPA
+0,376,western paper birch,Betula,papyrifera var. commutata,,,,hardwood,BEPA
+0,377,Alaska paper birch,Betula,papyrifera var. neoalaskana,,,,hardwood,BEPA
+0,378,northwestern paper birch,Betula,papyrifera var. subcordata,,,,hardwood,BEPA
+379,379,gray birch,Betula,populifolia,,,,hardwood,BEPO
+0,381,"chittamwood,gum bumelia",Bumelia,lanuginosa,,,,hardwood,BULA
+391,391,"American hornbeam,musclewood",Carpinus,caroliniana,,,,hardwood,CACA
+0,400,hickory sp.,Carya,sp.,,,,hardwood,CASP
+0,401,water hickory,Carya,aquatica,,,,hardwood,CAAQ
+0,402,bitternut hickory,Carya,cordiformis,,,,hardwood,CACO
+403,403,pignut hickory,Carya,glabra,,,,hardwood,CAGL
+0,404,pecan,Carya,illinoensis,,,,hardwood,CAIL
+0,405,shellbark hickory,Carya,laciniosa,,,,hardwood,CALA
+0,406,nutmeg hickory,,,,,2000,hardwood,
+407,407,shagbark hickory,Carya,ovata,,,,hardwood,CAOV
+0,408,black hickory,Carya,texana,,,,hardwood,CATE
+409,409,mockernut hickory,Carya,tomentosa,,,,hardwood,CATO
+0,410,sand hickory,,,,,2000,hardwood,
+0,421,American chestnut,Castanea,dentata,,,,hardwood,CADE
+0,422,Allegheny chinkapin,Castanea,pumila,,,,hardwood,CAPU
+0,423,Ozark chinkapin,Castanea,ozarkensis,,,,hardwood,CAOZ
+0,430,chinkapin,Castanopsis,sp.,,1994,,hardwood,CASP
+0,431,golden chinkapin,Castanopsis,chrysophylla,,,,hardwood,CACH
+0,450,catalpa,Catalpa,sp.,,,,hardwood,CASP
+0,451,southern catalpa,Catalpa,bignonioides,,,,hardwood,CABI
+0,452,northern catalpa,Catalpa,speciosa,,,,hardwood,CASP
+0,460,hackberry sp.,Celtis,sp.,,,,hardwood,CESP
+0,461,sugarberry,Celtis,laevigata,,,,hardwood,CELA
+0,462,hackberry,Celtis,occidentalis,,,,hardwood,CEOC
+0,463,netleaf hackberry,Celtis,reticulata,,,,hardwood,CERE
+0,471,eastern redbud,Cercis,canadensis,,,,hardwood,CECA
+0,475,curlleaf mountain-mahogany (w),Cercocarpus,ledifolius,,,,hardwood,CELE
+0,476,alder-leaf mountain-mahogany (w),Cercocarpus,montanus,,,,hardwood,CEMO
+0,477,hairy mountain-mahogany (w),Cercocarpus,breviflorus,,,,hardwood,CEBR
+0,478,birchleaf mountain-mahogany,Cercocarpus,betuloides,,1994,,hardwood,CEBE
+0,479,dwarf mountain-mahogany,Cercocarpus,intricatus,,1994,,hardwood,CEIN
+0,481,yellowwood cladrastis,Cladrastis,kentukea,,,,hardwood,CLKE
+491,491,flowering dogwood,Cornus,florida,,,,hardwood,COFL
+0,492,Pacific dogwood,Cornus,nuttallii,,,,hardwood,CONU
+0,500,hawthorn,Crataegus,sp.,,,,hardwood,CRSP
+0,501,hawthorn (Cr. Crus-Galli),,,,,1994,hardwood,
+0,502,hawthorn (Cr. Mollis),,,,,1994,hardwood,
+0,510,eucalyptus,Eucalyptus,sp.,,,,hardwood,EUSP
+0,521,common persimmon,Diospyros,virginiana,,,,hardwood,DIVI
+531,531,American beech,Fagus,grandifolia,,,,hardwood,FAGR
+0,540,ash,Fraxinus,sp.,,,,hardwood,FRSP
+541,541,white ash,Fraxinus,americana,,,,hardwood,FRAM
+0,542,Oregon ash,Fraxinus,latifolia,,,,hardwood,FRLA
+543,543,black ash,Fraxinus,nigra,,,,hardwood,FRNI
+544,544,green ash,Fraxinus,pennsylvanica,,,,hardwood,FRPE
+0,545,pumpkin ash,Fraxinus,profunda,,,,hardwood,FRPR
+0,546,blue ash,Fraxinus,quadrangulata,,,,hardwood,FRQU
+0,547,velvet ash,Fraxinus,velutina,,,,hardwood,FRVE
+0,548,Carolina ash,,,,,2000,hardwood,
+0,551,waterlocust,Gleditsia,aquatica,,,,hardwood,GLAQ
+0,552,honeylocust,Gleditsia,triacanthos,,,,hardwood,GLTR
+0,555,loblolly-bay,Gordonia,lasianthus,,,,hardwood,GOLA
+0,571,Kentucky coffeetree,Gymnocladus,dioicus,,,,hardwood,GYDI
+0,580,Mountain silverbell,Halesia,sp.,,,,hardwood,HASP
+0,581,Carolina silverbell,Halesia,carolina,Changed to 580 in 1994 ,1994,,hardwood,HACA
+0,591,American holly,Ilex,opaca,,,,hardwood,ILOP
+0,600,walnut,Juglans,sp.,,,,hardwood,JUSP
+0,601,butternut,Juglans,cinerea,,,,hardwood,JUCI
+0,602,black walnut,Juglans,nigra,,,,hardwood,JUNI
+0,603,California black walnut,Juglans,hindsii,,,,hardwood,JUHI
+0,604,southern California black,Juglans,californica walnut,,,,hardwood,JUCA
+0,605,palo verde /park.,Leguminosae,parkinsonia,Changed to 715 in 1994 ,1994,,hardwood,LEPA
+0,606,palo verde /cerc.,Leguminosae,cercidium,Changed to 716 in 1994 ,1994,,hardwood,LECE
+611,611,sweetgum,Liquidambar,styraciflua,,,,hardwood,LIST
+621,621,yellow-poplar,Liriodendron,tulipifera,,,,hardwood,LITU
+0,631,tanoak,Lithocarpus,densiflorus,,,,hardwood,LIDE
+0,641,Osage-orange,Maclura,pomifera,,,,hardwood,MAPO
+0,650,magnolia sp.,Magnolia,sp.,,,,hardwood,MASP
+0,651,cucumbertree,Magnolia,acuminata,,,,hardwood,MAAC
+0,652,southern magnolia,Magnolia,grandiflora,,,,hardwood,MAGR
+0,653,sweetbay,Magnolia,virginiana,,,,hardwood,MAVI
+0,654,bigleaf magnolia,Magnolia,macrophylla,,,,hardwood,MAMA
+0,655,Mountain Magnolia,,,,,,hardwood,
+0,660,apple sp.,Malus,sp.,,,,hardwood,MASP
+0,661,Oregon crab apple,Malus,fusca,,,,hardwood,MAFU
+0,680,mulberry sp.,Morus,sp.,,,,hardwood,MOSP
+0,681,white mulberry,Morus,alba,,,,hardwood,MOAL
+0,682,red mulberry,Morus,rubra,,,,hardwood,MORU
+0,691,water tupelo,Nyssa,aquatica,,,,hardwood,NYAQ
+0,692,ogeechee tupelo,Nyssa,ogeche,,,,hardwood,NYOG
+693,693,blackgum,Nyssa,sylvatica,,,,hardwood,NYSY
+0,694,swamp tupelo,Nyssa,sylvatica var. biflora,,,,hardwood,NYSY
+701,701,"eastern hophornbeam,ironwood",Ostrya,virginiana,,,,hardwood,OSVI
+711,711,sourwood,Oxydendrum,arboreum,,,,hardwood,OXAR
+0,712,"paulownia, empress tree",Paulownia,tomentosa,,,,hardwood,PATO
+0,715,"Palo verde, yellow",,,,,1994,hardwood,
+0,716,"Palo verde, blue",,,,,1994,hardwood,
+0,717,Jerusalem thorn,,,,,1994,hardwood,
+0,721,redbay,Persea,borbonia,,,,hardwood,PEBO
+0,722,"water elm, planer tree",Planera,aquatica,,,,hardwood,PLAQ
+0,730,sycamore california,Platanus,californica,,,,hardwood,PLCA
+0,731,sycamore,Platanus,occidentalis,,,,hardwood,PLOC
+0,740,cottonwood,Populus,sp.,,,,hardwood,POSP
+741,741,balsam poplar,Populus,balsamifera,,,,hardwood,POBA
+0,742,eastern cottonwood,Populus,deltoides,,,,hardwood,PODE
+743,743,bigtooth aspen,Populus,grandidentata,,,,hardwood,POGR
+0,744,swamp cottonwood,Populus,heterophylla,,,,hardwood,POHE
+0,745,plains cottonwood,Populus,sargentii,,,,hardwood,POSA
+746,746,quaking aspen,Populus,tremuloides,,,,hardwood,POTR
+0,747,black cottonwood,Populus,trichocarpa,,,,hardwood,POTR
+0,748,fremont poplar,Populus,fremontii,,,,hardwood,POFR
+0,749,narrowleaf cottonwood,Populus,angustifolia,,,,hardwood,POAN
+0,752,silver poplar,Populus,alba,,,,hardwood,POAL
+0,755,mesquite (w),Prosopis,sp.,,,,hardwood,PRSP
+0,756,Western Honey Mesquite,,,,,1994,hardwood,
+0,757,Velvet Mesquite,,,,,1994,hardwood,
+0,758,Screwbean Mesquite,,,,,1994,hardwood,
+0,760,"cherry, plum sp.",Prunus,sp.,,,,hardwood,PRSP
+761,761,pin cherry,Prunus,pensylvanica,,,,hardwood,PRPE
+762,762,black cherry,Prunus,serotina,,,,hardwood,PRSE
+0,763,chokecherry,Prunus,virginiana,,,,hardwood,PRVI
+0,764,"plums, cherries,",Prunus,sp. except 762,Changed to 760 in 1994 ,1994,,hardwood,PRSP
+0,765,Canada plum,Prunus,nigra,,,,hardwood,PRNI
+0,766,wild plum,Prunus,americana,,,,hardwood,PRAM
+0,768,Bitter ch. (emarginata),,,,,1994,hardwood,
+,771,sweet cherry,Prunus,avium,,,,hardwood,PRAV
+0,800,"oak, deciduous",Quercus,sp.,,,,hardwood,QUSP
+0,801,"coastal live oak, California live oak",Quercus,agrifolia,,,,hardwood,QUAG
+802,802,white oak,Quercus,alba,,,,hardwood,QUAL
+0,803,"Arizona white oak, Gray oak (w)",Quercus,"arizonica, grisea",,,,hardwood,QUAR
+0,804,swamp white oak,Quercus,bicolor,,,,hardwood,QUBI
+0,805,canyon live oak,Quercus,chrysolepsis,,,,hardwood,QUCH
+806,806,scarlet oak,Quercus,coccinea,,,,hardwood,QUCO
+0,807,blue oak,Quercus,douglassi,,,,hardwood,QUDO
+0,808,durand oak,Quercus,durandii,,,,hardwood,QUDU
+0,809,northern pin oak,Quercus,ellipsoidalis,,,,hardwood,QUEL
+0,810,emery oak (w),Quercus,emoryi,,,,hardwood,QUEM
+0,811,engelmann oak,Quercus,engelmannii,,,,hardwood,QUEN
+812,812,southern red oak,Quercus,falcata var. falcata,,,,hardwood,QUFA
+0,813,"cherrybark oak,swamp red oak",Quercus,falcata  var. pagodaefolia,,,,hardwood,QUFA
+0,814,gambel oak (w),Quercus,gambelii,,,,hardwood,QUGA
+0,815,Oregon white oak,Quercus,garryana,,,,hardwood,QUGA
+0,816,"bear oak, scrub oak",Quercus,ilicifolia,,,,hardwood,QUIL
+0,817,shingle oak,Quercus,imbricaria,,,,hardwood,QUIM
+0,818,California black oak,Quercus,kelloggii,,,,hardwood,QUKE
+0,819,turkey oak,Quercus,laevis,,,,hardwood,QULA
+0,820,laurel oak,Quercus,laurifolia,,,,hardwood,QULA
+0,821,"valley oak, California white oak",Quercus,lobata,,,,hardwood,QULO
+0,822,overcup oak,Quercus,lyrata,,,,hardwood,QULY
+823,823,bur oak,Quercus,macrocarpa,,,,hardwood,QUMA
+0,824,blackjack oak,Quercus,marilandica,,,,hardwood,QUMA
+0,825,swamp chestnut oak,Quercus,michauxii,,,,hardwood,QUMI
+0,826,chinkapin oak (w),Quercus,muehlenbergii,,,,hardwood,QUMU
+827,827,water oak,Quercus,nigra,,,,hardwood,QUNI
+0,828,nuttall oak,Quercus,nuttalii,,,,hardwood,QUNU
+0,829,Mexican blue oak (w),Quercus,oblongifolia,,,,hardwood,QUOB
+0,830,pin oak,Quercus,palustris,,,,hardwood,QUPA
+0,831,willow oak,Quercus,phellos,,,,hardwood,QUPH
+832,832,chestnut oak,Quercus,prinus,,,,hardwood,QUPR
+833,833,northern red oak,Quercus,rubra,,,,hardwood,QURU
+0,834,shumard oak,Quercus,shumardii,,,,hardwood,QUSH
+835,835,post oak,Quercus,stellata,,,,hardwood,QUST
+0,836,delta post oak,Quercus,stellata var. Mississippiensis,,,,hardwood,QUST
+837,837,black oak,Quercus,velutina,,,,hardwood,QUVE
+0,838,live oak,Quercus,virginiana,,,,hardwood,QUVI
+0,839,interior live oak,Quercus,wislizenii,,,,hardwood,QUWI
+0,840,dwarf post oak,Quercus,stellata var stellata,,,,hardwood,QUST
+0,841,dwarf live oak,Quercus,sp.,,,,hardwood,QUSP
+0,842,bluejack oak,Quercus,incana,,,,hardwood,QUIN
+0,843,silverleaf oak (w),Quercus,hypoleucoides,,,,hardwood,QUHY
+0,844,Oglethorpe oak,,,,,2000,hardwood,
+0,845,Dwarf chinakapin oak,,,,,2000,hardwood,
+0,848,western Oak (Deciduous),Quercus,sp.,Changed to 800 in 1994 ,1994,,hardwood,QUSP
+0,849,western Oak (Evergreen),Quercus,sp.,Changed to 850 in 1994 ,1994,,hardwood,QUSP
+0,850,oak - evergreen,Quercus,sp.,,,,hardwood,QUSP
+0,899,scrub oak,Quercus,sp.,Changed to 800 in 1994 ,1994,,hardwood,QUSP
+901,901,black locust,Robinia,pseudoacacia,,,,hardwood,ROPS
+0,902,New Mexico locus (w),Robinia,neomexicana,,,,hardwood,RONE
+0,911,Palmetto spp,,,,,2000,hardwood,
+0,919,Soapberry (Sap. Drummondii),,,,,1994,hardwood,
+0,920,willow,Salix,sp.,,1994,,hardwood,SASP
+0,921,peachleaf willow,Salix,amygdaloides,,,,hardwood,SAAM
+0,922,black willow,Salix,nigra,,,,hardwood,SANI
+0,924,Scouler willow,,,,,1994,hardwood,
+0,927,white willow,Salix,alba,,,1994,hardwood,SAAL2
+0,928,diamond willow,Salix,eriocephala,,1994,,hardwood,SAER
+931,931,sassafras,Sassafras,albidum,,,,hardwood,SAAL
+0,935,American mountain-ash,Sorbus,americana,,,,hardwood,SOAM
+0,936,European mountain-ash,Sorbus,aucuparia,,,,hardwood,SOAU
+0,950,basswood,Tilia,sp.,,,,hardwood,TISP
+951,951,American basswood,Tilia,americana,,,,hardwood,TIAM
+0,952,white basswood,Tilia,heterophylla,,,,hardwood,TIHE
+0,953,Carolina basswood,,,,,2000,hardwood,
+0,970,elm,Ulmus,sp.,,,,hardwood,ULSP
+971,971,winged elm,Ulmus,alata,,,,hardwood,ULAL
+972,972,American elm,Ulmus,americana,,,,hardwood,ULAM
+0,973,cedar elm,Ulmus,crassifolia,,,,hardwood,ULCR
+0,974,Siberian elm,Ulmus,pumila,,,,hardwood,ULPU
+975,975,slippery elm,Ulmus,rubra,,,,hardwood,ULRU
+0,976,September elm,Ulmus,serotina,,,,hardwood,ULSE
+0,977,rock elm,Ulmus,thomasii,,,,hardwood,ULTH
+0,981,California laurel,Umellularia,californica,,,,hardwood,UMCA
+0,989,mangrove,,,,,2000,hardwood,
+0,990,Arizona ironwood (w),Olneya,tesota,,,,hardwood,OLTE
+0,991,salt cedar,Tamarisk,sp.,,,,hardwood,TASP
+0,992,melaleuca,,,,,2000,hardwood,
+0,993,chinaberry,Melia,azedarach,,,,hardwood,MEAZ
+0,994,Chinese tallowtree,Sapium,sebiferum,,,,hardwood,SASE
+0,995,tung-oil tree,Aleurites,fordii,,,,hardwood,ALFO
+0,996,smoketree,Cotinus,obovatus,,,,hardwood,COOB
+0,997,Russian olive,,,,,1994,hardwood,
+0,998,unknown hardwood,,,,,2001,hardwood,
+0,999,unknown,---,---,,,,hardwood,UNKN
